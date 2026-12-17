@@ -1,0 +1,5 @@
+[
+  { "name": "small", "pixels": 8 },
+  { "name": "medium", "pixels": 16 },
+  { "name": "large", "pixels": 32 }
+]
