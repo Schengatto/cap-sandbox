@@ -1,0 +1,2 @@
+#!/bin/sh
+echo "pre-push ran" >> /c/workspace/CODEPRESS/codepress-autopilot/.tmp/cap128/hook-marker
