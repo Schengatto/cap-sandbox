@@ -1,1 +1,2 @@
 - 2026-11-19: first production run of the Workspace runner orchestrator (WSP-460).
+- 2026-12-24: this repository has no LICENSE file; it is a throwaway sandbox for manual tests of Codepress Autopilot (CAPT-6).
